@@ -1,0 +1,98 @@
+@import 'tailwindcss';
+body {
+  margin: 0;
+  background: #faf8f4;
+  color: #292524;
+  font-family: system-ui, sans-serif;
+}
+button:not(:disabled),
+a,
+select,
+input[type='radio'] {
+  cursor: pointer;
+}
+button,
+a {
+  transition:
+    filter 0.2s,
+    background-color 0.2s,
+    box-shadow 0.2s;
+}
+button:not(:disabled):hover,
+a:hover {
+  filter: brightness(0.85);
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #ea580c;
+  outline-offset: 3px;
+}
+.primary {
+  display: inline-block;
+  background: #c2410c;
+  color: white;
+  padding: 0.8rem 1rem;
+  border-radius: 0.75rem;
+  font-weight: 650;
+  text-align: center;
+}
+.primary:hover {
+  background: #9a3412;
+}
+.stepper {
+  background: #f5f0e9;
+  border: 1px solid #ded5c9;
+  border-radius: 0.6rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  font-weight: bold;
+}
+.hero {
+  background: #292524;
+  color: #fff7ed;
+  padding: 2rem;
+  border-radius: 1.25rem;
+  margin-bottom: 2rem;
+}
+.hero h1 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 750;
+  margin: 0.4rem 0;
+}
+.eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  color: #fdba74;
+  font-weight: 700;
+}
+.pizza-card {
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s;
+}
+.pizza-card:hover {
+  box-shadow: 0 8px 24px #29252415;
+}
+.pizza-card > .primary {
+  margin-top: auto;
+}
+.pizza-card > p:last-of-type {
+  margin-bottom: 0.75rem;
+}
+.v-enter-active,
+.v-leave-active {
+  transition:
+    opacity 0.25s,
+    transform 0.25s;
+}
+.v-enter-from,
+.v-leave-to {
+  opacity: 0;
+  transform: translateX(30px);
+}
