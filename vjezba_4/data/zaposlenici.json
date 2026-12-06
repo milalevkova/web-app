@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "ime": "Marko",
+    "prezime": "Horvat",
+    "godine_staža": 5,
+    "pozicija": "Programer"
+  },
+  {
+    "id": 2,
+    "ime": "Ana",
+    "prezime": "Kovač",
+    "godine_staža": 8,
+    "pozicija": "Dizajner"
+  },
+  {
+    "id": 3,
+    "ime": "Ivan",
+    "prezime": "Marić",
+    "godine_staža": 2,
+    "pozicija": "Programer"
+  },
+  {
+    "id": 4,
+    "ime": "Petra",
+    "prezime": "Novak",
+    "godine_staža": 12,
+    "pozicija": "Voditelj projekta"
+  },
+  {
+    "ime": "Mario",
+    "prezime": "Babić",
+    "godine_staža": 3,
+    "pozicija": "Programer",
+    "id": 5
+  }
+]
